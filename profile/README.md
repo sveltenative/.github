@@ -8,11 +8,11 @@
 
 </div>
 
-Svelte Native is a platform for building native apps with Svelte. The Svelte compiler turns your components into apps built from each platform's own interface, starting with iOS and iPadOS, with Android and other platforms to follow. It's in early development and will change before 1.0.
+Svelte Native lets you write Svelte components with HTML elements and CSS, and run them as native iOS and Android apps and on the web, from one codebase.
 
 | Repository                                                           | What's in it                       |
 | -------------------------------------------------------------------- | ---------------------------------- |
-| [sveltenative](https://github.com/sveltenative/sveltenative)         | The library, the CLI, and the docs |
+| [sveltenative](https://github.com/sveltenative/sveltenative)         | The library                        |
 | [sveltenative.dev](https://github.com/sveltenative/sveltenative.dev) | The website                        |
 
 Follow along on [sveltenative.dev](https://sveltenative.dev) and [Bluesky](https://bsky.app/profile/sveltenative.dev).
